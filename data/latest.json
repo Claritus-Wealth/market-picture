@@ -1,7 +1,7 @@
 {
- "date": "2026-11-28",
- "run": "2026-11-28 12:04 UTC",
- "etf_cutoff": "2026-11-27",
+ "date": "2026-12-01",
+ "run": "2026-12-01 10:04 UTC",
+ "etf_cutoff": "2026-11-30",
  "results": [
   {
    "kind": "etf",
@@ -18,12 +18,12 @@
    "added": 1,
    "revisions": [],
    "first": "2009-09-25",
-   "last_date": "2026-11-27",
-   "last_value": 106.18,
-   "n": 4339,
+   "last_date": "2026-11-30",
+   "last_value": 107.33,
+   "n": 4340,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.864
+   "prev_date": "2026-11-27",
+   "change_pct": 1.083
   },
   {
    "kind": "etf",
@@ -40,12 +40,12 @@
    "added": 1,
    "revisions": [],
    "first": "2011-10-21",
-   "last_date": "2026-11-27",
-   "last_value": 88.5,
-   "n": 3814,
+   "last_date": "2026-11-30",
+   "last_value": 89.69,
+   "n": 3815,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.981
+   "prev_date": "2026-11-27",
+   "change_pct": 1.345
   },
   {
    "kind": "etf",
@@ -62,12 +62,12 @@
    "added": 1,
    "revisions": [],
    "first": "2014-06-09",
-   "last_date": "2026-11-27",
-   "last_value": 36.44,
-   "n": 3153,
+   "last_date": "2026-11-30",
+   "last_value": 37.56,
+   "n": 3154,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 2.735
+   "prev_date": "2026-11-27",
+   "change_pct": 3.074
   },
   {
    "kind": "etf",
@@ -84,12 +84,12 @@
    "added": 1,
    "revisions": [],
    "first": "2009-01-02",
-   "last_date": "2026-11-27",
-   "last_value": 10.45,
-   "n": 4524,
+   "last_date": "2026-11-30",
+   "last_value": 10.446,
+   "n": 4525,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.713
+   "prev_date": "2026-11-27",
+   "change_pct": -0.038
   },
   {
    "kind": "etf",
@@ -106,12 +106,12 @@
    "added": 1,
    "revisions": [],
    "first": "2012-02-28",
-   "last_date": "2026-11-27",
-   "last_value": 93.440002,
-   "n": 3726,
+   "last_date": "2026-11-30",
+   "last_value": 93.169998,
+   "n": 3727,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.929
+   "prev_date": "2026-11-27",
+   "change_pct": -0.289
   },
   {
    "kind": "etf",
@@ -128,12 +128,12 @@
    "added": 1,
    "revisions": [],
    "first": "2010-05-19",
-   "last_date": "2026-11-27",
-   "last_value": 600.65,
-   "n": 4175,
+   "last_date": "2026-11-30",
+   "last_value": 608.08,
+   "n": 4176,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.795
+   "prev_date": "2026-11-27",
+   "change_pct": 1.237
   },
   {
    "kind": "etf",
@@ -150,12 +150,12 @@
    "added": 1,
    "revisions": [],
    "first": "2014-09-30",
-   "last_date": "2026-11-27",
-   "last_value": 41.435001,
-   "n": 3073,
+   "last_date": "2026-11-30",
+   "last_value": 41.459999,
+   "n": 3074,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.803
+   "prev_date": "2026-11-27",
+   "change_pct": 0.06
   },
   {
    "kind": "etf",
@@ -166,20 +166,22 @@
    "yahoo": "SJPA.L",
    "dist": false,
    "flags": [
-    "move over 25% on 2026-11-26 - possible pence/pounds glitch"
+    "1 stored price(s) differ from source now"
    ],
    "status": "check",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 2,
-   "revisions": [],
+   "added": 1,
+   "revisions": [
+    "2026-11-26: stored 75.416602, source now 57.67"
+   ],
    "first": "2009-09-25",
-   "last_date": "2026-11-27",
-   "last_value": 58.71,
-   "n": 4339,
+   "last_date": "2026-11-30",
+   "last_value": 59.59,
+   "n": 4340,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": -22.152
+   "prev_date": "2026-11-27",
+   "change_pct": 1.499
   },
   {
    "kind": "etf",
@@ -196,12 +198,12 @@
    "added": 1,
    "revisions": [],
    "first": "2010-01-12",
-   "last_date": "2026-11-27",
-   "last_value": 178.18,
-   "n": 4264,
+   "last_date": "2026-11-30",
+   "last_value": 178.92,
+   "n": 4265,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 1.129
+   "prev_date": "2026-11-27",
+   "change_pct": 0.415
   },
   {
    "kind": "etf",
@@ -218,12 +220,12 @@
    "added": 1,
    "revisions": [],
    "first": "2013-05-21",
-   "last_date": "2026-11-27",
-   "last_value": 28.9475,
-   "n": 3418,
+   "last_date": "2026-11-30",
+   "last_value": 29.99,
+   "n": 3419,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 3.393
+   "prev_date": "2026-11-27",
+   "change_pct": 3.601
   },
   {
    "kind": "etf",
@@ -240,12 +242,12 @@
    "added": 1,
    "revisions": [],
    "first": "2009-01-02",
-   "last_date": "2026-11-27",
-   "last_value": 73.69,
-   "n": 4519,
+   "last_date": "2026-11-30",
+   "last_value": 79.015,
+   "n": 4520,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 5.178
+   "prev_date": "2026-11-27",
+   "change_pct": 7.226
   },
   {
    "kind": "etf",
@@ -262,12 +264,12 @@
    "added": 1,
    "revisions": [],
    "first": "2009-01-02",
-   "last_date": "2026-11-27",
-   "last_value": 122.815,
-   "n": 4523,
+   "last_date": "2026-11-30",
+   "last_value": 130.04,
+   "n": 4524,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": -0.272
+   "prev_date": "2026-11-27",
+   "change_pct": 5.883
   },
   {
    "kind": "etf",
@@ -284,12 +286,12 @@
    "added": 1,
    "revisions": [],
    "first": "2009-01-02",
-   "last_date": "2026-11-27",
-   "last_value": 22.49,
-   "n": 4524,
+   "last_date": "2026-11-30",
+   "last_value": 22.345,
+   "n": 4525,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.875
+   "prev_date": "2026-11-27",
+   "change_pct": -0.645
   },
   {
    "kind": "etf",
@@ -306,12 +308,12 @@
    "added": 1,
    "revisions": [],
    "first": "2014-10-06",
-   "last_date": "2026-11-27",
-   "last_value": 56.5,
-   "n": 3069,
+   "last_date": "2026-11-30",
+   "last_value": 57.15,
+   "n": 3070,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 1.546
+   "prev_date": "2026-11-27",
+   "change_pct": 1.15
   },
   {
    "kind": "etf",
@@ -328,12 +330,12 @@
    "added": 1,
    "revisions": [],
    "first": "2014-10-06",
-   "last_date": "2026-11-27",
-   "last_value": 66.73,
-   "n": 3069,
+   "last_date": "2026-11-30",
+   "last_value": 67.11,
+   "n": 3070,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.512
+   "prev_date": "2026-11-27",
+   "change_pct": 0.569
   },
   {
    "kind": "etf",
@@ -350,12 +352,12 @@
    "added": 1,
    "revisions": [],
    "first": "2014-10-06",
-   "last_date": "2026-11-27",
-   "last_value": 74.25,
-   "n": 3069,
+   "last_date": "2026-11-30",
+   "last_value": 76.34,
+   "n": 3070,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 1.768
+   "prev_date": "2026-11-27",
+   "change_pct": 2.815
   },
   {
    "kind": "etf",
@@ -372,12 +374,12 @@
    "added": 1,
    "revisions": [],
    "first": "2018-03-27",
-   "last_date": "2026-11-27",
-   "last_value": 7.607,
-   "n": 2191,
+   "last_date": "2026-11-30",
+   "last_value": 7.65,
+   "n": 2192,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.848
+   "prev_date": "2026-11-27",
+   "change_pct": 0.565
   },
   {
    "kind": "etf",
@@ -394,12 +396,12 @@
    "added": 1,
    "revisions": [],
    "first": "2010-01-26",
-   "last_date": "2026-11-27",
-   "last_value": 1166.0,
-   "n": 4248,
+   "last_date": "2026-11-30",
+   "last_value": 1191.0,
+   "n": 4249,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 1.462
+   "prev_date": "2026-11-27",
+   "change_pct": 2.144
   },
   {
    "kind": "etf",
@@ -416,12 +418,12 @@
    "added": 1,
    "revisions": [],
    "first": "2012-01-03",
-   "last_date": "2026-11-27",
-   "last_value": 95.349998,
-   "n": 3737,
+   "last_date": "2026-11-30",
+   "last_value": 97.449997,
+   "n": 3738,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 1.258
+   "prev_date": "2026-11-27",
+   "change_pct": 2.202
   },
   {
    "kind": "etf",
@@ -438,12 +440,12 @@
    "added": 1,
    "revisions": [],
    "first": "2012-01-03",
-   "last_date": "2026-11-27",
-   "last_value": 51.619999,
-   "n": 3737,
+   "last_date": "2026-11-30",
+   "last_value": 51.380001,
+   "n": 3738,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": -0.019
+   "prev_date": "2026-11-27",
+   "change_pct": -0.465
   },
   {
    "kind": "etf",
@@ -460,12 +462,12 @@
    "added": 1,
    "revisions": [],
    "first": "2012-01-03",
-   "last_date": "2026-11-27",
-   "last_value": 56.665001,
-   "n": 3737,
+   "last_date": "2026-11-30",
+   "last_value": 57.5,
+   "n": 3738,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.908
+   "prev_date": "2026-11-27",
+   "change_pct": 1.474
   },
   {
    "kind": "etf",
@@ -482,12 +484,12 @@
    "added": 1,
    "revisions": [],
    "first": "2011-01-04",
-   "last_date": "2026-11-27",
-   "last_value": 35.702499,
-   "n": 3984,
+   "last_date": "2026-11-30",
+   "last_value": 35.834999,
+   "n": 3985,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.904
+   "prev_date": "2026-11-27",
+   "change_pct": 0.371
   },
   {
    "kind": "etf",
@@ -504,12 +506,12 @@
    "added": 1,
    "revisions": [],
    "first": "2012-01-03",
-   "last_date": "2026-11-27",
-   "last_value": 60.994999,
-   "n": 3737,
+   "last_date": "2026-11-30",
+   "last_value": 61.799999,
+   "n": 3738,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 1.052
+   "prev_date": "2026-11-27",
+   "change_pct": 1.32
   },
   {
    "kind": "etf",
@@ -526,12 +528,12 @@
    "added": 1,
    "revisions": [],
    "first": "2012-01-03",
-   "last_date": "2026-11-27",
-   "last_value": 46.125,
-   "n": 3737,
+   "last_date": "2026-11-30",
+   "last_value": 45.744999,
+   "n": 3738,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": -0.103
+   "prev_date": "2026-11-27",
+   "change_pct": -0.824
   },
   {
    "kind": "etf",
@@ -548,12 +550,12 @@
    "added": 1,
    "revisions": [],
    "first": "2012-01-03",
-   "last_date": "2026-11-27",
-   "last_value": 52.630001,
-   "n": 3738,
+   "last_date": "2026-11-30",
+   "last_value": 52.985001,
+   "n": 3739,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 1.573
+   "prev_date": "2026-11-27",
+   "change_pct": 0.675
   },
   {
    "kind": "etf",
@@ -564,7 +566,7 @@
    "yahoo": "XWUS.L",
    "dist": false,
    "flags": [
-    "history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.25%)"
+    "history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.26%)"
    ],
    "status": "ok",
    "source": "yfinance",
@@ -572,12 +574,12 @@
    "added": 1,
    "revisions": [],
    "first": "2010-11-22",
-   "last_date": "2026-11-27",
-   "last_value": 36.549999,
-   "n": 4013,
+   "last_date": "2026-11-30",
+   "last_value": 36.5825,
+   "n": 4014,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": -0.103
+   "prev_date": "2026-11-27",
+   "change_pct": 0.089
   },
   {
    "kind": "etf",
@@ -594,12 +596,12 @@
    "added": 1,
    "revisions": [],
    "first": "2012-01-03",
-   "last_date": "2026-11-27",
-   "last_value": 56.830002,
-   "n": 3737,
+   "last_date": "2026-11-30",
+   "last_value": 57.389999,
+   "n": 3738,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 1.809
+   "prev_date": "2026-11-27",
+   "change_pct": 0.985
   },
   {
    "kind": "etf",
@@ -616,12 +618,12 @@
    "added": 1,
    "revisions": [],
    "first": "2012-01-03",
-   "last_date": "2026-11-27",
-   "last_value": 23.309999,
-   "n": 3737,
+   "last_date": "2026-11-30",
+   "last_value": 23.77,
+   "n": 3738,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.778
+   "prev_date": "2026-11-27",
+   "change_pct": 1.973
   },
   {
    "kind": "etf",
@@ -638,12 +640,12 @@
    "added": 1,
    "revisions": [],
    "first": "2009-04-17",
-   "last_date": "2026-11-27",
+   "last_date": "2026-11-30",
    "last_value": 126.080002,
-   "n": 4452,
+   "n": 4453,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": -0.008
+   "prev_date": "2026-11-27",
+   "change_pct": 0.0
   },
   {
    "kind": "etf",
@@ -660,12 +662,12 @@
    "added": 1,
    "revisions": [],
    "first": "2008-01-02",
-   "last_date": "2026-11-27",
-   "last_value": 9.5,
-   "n": 4778,
+   "last_date": "2026-11-30",
+   "last_value": 9.5075,
+   "n": 4779,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": -0.21
+   "prev_date": "2026-11-27",
+   "change_pct": 0.079
   },
   {
    "kind": "etf",
@@ -682,12 +684,12 @@
    "added": 1,
    "revisions": [],
    "first": "2012-05-17",
-   "last_date": "2026-11-27",
-   "last_value": 33.540001,
-   "n": 3672,
+   "last_date": "2026-11-30",
+   "last_value": 33.650002,
+   "n": 3673,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": -0.622
+   "prev_date": "2026-11-27",
+   "change_pct": 0.328
   },
   {
    "kind": "etf",
@@ -704,12 +706,12 @@
    "added": 1,
    "revisions": [],
    "first": "2008-01-02",
-   "last_date": "2026-11-27",
-   "last_value": 10.486,
-   "n": 4778,
+   "last_date": "2026-11-30",
+   "last_value": 10.502,
+   "n": 4779,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.057
+   "prev_date": "2026-11-27",
+   "change_pct": 0.153
   },
   {
    "kind": "etf",
@@ -726,12 +728,12 @@
    "added": 1,
    "revisions": [],
    "first": "2008-01-02",
-   "last_date": "2026-11-27",
-   "last_value": 118.589996,
-   "n": 4778,
+   "last_date": "2026-11-30",
+   "last_value": 118.610001,
+   "n": 4779,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.084
+   "prev_date": "2026-11-27",
+   "change_pct": 0.017
   },
   {
    "kind": "etf",
@@ -748,12 +750,12 @@
    "added": 1,
    "revisions": [],
    "first": "2013-06-25",
-   "last_date": "2026-11-27",
-   "last_value": 85.339996,
-   "n": 3376,
+   "last_date": "2026-11-30",
+   "last_value": 85.370003,
+   "n": 3377,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.006
+   "prev_date": "2026-11-27",
+   "change_pct": 0.035
   },
   {
    "kind": "etf",
@@ -770,12 +772,12 @@
    "added": 1,
    "revisions": [],
    "first": "2018-03-21",
-   "last_date": "2026-11-27",
-   "last_value": 3.6405,
-   "n": 2196,
+   "last_date": "2026-11-30",
+   "last_value": 3.63,
+   "n": 2197,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.138
+   "prev_date": "2026-11-27",
+   "change_pct": -0.288
   },
   {
    "kind": "etf",
@@ -792,12 +794,12 @@
    "added": 1,
    "revisions": [],
    "first": "2017-11-21",
-   "last_date": "2026-11-27",
-   "last_value": 4.561,
-   "n": 2279,
+   "last_date": "2026-11-30",
+   "last_value": 4.565,
+   "n": 2280,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": -0.306
+   "prev_date": "2026-11-27",
+   "change_pct": 0.088
   },
   {
    "kind": "etf",
@@ -814,12 +816,12 @@
    "added": 1,
    "revisions": [],
    "first": "2018-03-05",
-   "last_date": "2026-11-27",
-   "last_value": 4.55,
-   "n": 2208,
+   "last_date": "2026-11-30",
+   "last_value": 4.542,
+   "n": 2209,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.408
+   "prev_date": "2026-11-27",
+   "change_pct": -0.176
   },
   {
    "kind": "etf",
@@ -836,12 +838,12 @@
    "added": 1,
    "revisions": [],
    "first": "2011-11-25",
-   "last_date": "2026-11-27",
-   "last_value": 24.5325,
-   "n": 3791,
+   "last_date": "2026-11-30",
+   "last_value": 24.55,
+   "n": 3792,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": -0.173
+   "prev_date": "2026-11-27",
+   "change_pct": 0.071
   },
   {
    "kind": "etf",
@@ -858,12 +860,12 @@
    "added": 1,
    "revisions": [],
    "first": "2018-09-25",
-   "last_date": "2026-11-27",
-   "last_value": 34.44012,
-   "n": 2066,
+   "last_date": "2026-11-30",
+   "last_value": 34.39574,
+   "n": 2067,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.395
+   "prev_date": "2026-11-27",
+   "change_pct": -0.129
   },
   {
    "kind": "etf",
@@ -880,12 +882,12 @@
    "added": 1,
    "revisions": [],
    "first": "2023-04-28",
-   "last_date": "2026-11-27",
-   "last_value": 6.4125,
-   "n": 908,
+   "last_date": "2026-11-30",
+   "last_value": 6.423,
+   "n": 909,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.258
+   "prev_date": "2026-11-27",
+   "change_pct": 0.164
   },
   {
    "kind": "etf",
@@ -902,12 +904,12 @@
    "added": 1,
    "revisions": [],
    "first": "2009-01-02",
-   "last_date": "2026-11-27",
-   "last_value": 18.895,
-   "n": 4523,
+   "last_date": "2026-11-30",
+   "last_value": 18.915,
+   "n": 4524,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 0.026
+   "prev_date": "2026-11-27",
+   "change_pct": 0.106
   },
   {
    "kind": "etf",
@@ -924,12 +926,12 @@
    "added": 1,
    "revisions": [],
    "first": "2017-06-14",
-   "last_date": "2026-11-27",
-   "last_value": 67.160004,
-   "n": 2390,
+   "last_date": "2026-11-30",
+   "last_value": 67.764999,
+   "n": 2391,
    "age_days": 1,
-   "prev_date": "2026-11-26",
-   "change_pct": 4.651
+   "prev_date": "2026-11-27",
+   "change_pct": 0.901
   },
   {
    "kind": "rate",
@@ -940,14 +942,14 @@
    "code": "IUDBEDR",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 2,
    "revisions": [],
    "first": "2000-01-04",
-   "last_date": "2026-11-26",
+   "last_date": "2026-11-30",
    "last_value": 4.0,
-   "n": 6799,
-   "age_days": 2,
-   "prev_date": "2026-11-25",
+   "n": 6801,
+   "age_days": 1,
+   "prev_date": "2026-11-27",
    "change_bp": 0.0
   },
   {
@@ -959,15 +961,15 @@
    "code": "IUDMNPY",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 2,
    "revisions": [],
    "first": "2000-01-04",
-   "last_date": "2026-11-25",
-   "last_value": 5.0986,
-   "n": 6798,
-   "age_days": 3,
-   "prev_date": "2026-11-24",
-   "change_bp": -5.4
+   "last_date": "2026-11-27",
+   "last_value": 5.156,
+   "n": 6800,
+   "age_days": 4,
+   "prev_date": "2026-11-26",
+   "change_bp": 3.2
   },
   {
    "kind": "rate",
@@ -978,15 +980,15 @@
    "code": "IUDSNPY",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 2,
    "revisions": [],
    "first": "2000-01-04",
-   "last_date": "2026-11-25",
-   "last_value": 4.7549,
-   "n": 6798,
-   "age_days": 3,
-   "prev_date": "2026-11-24",
-   "change_bp": -9.5
+   "last_date": "2026-11-27",
+   "last_value": 4.8496,
+   "n": 6800,
+   "age_days": 4,
+   "prev_date": "2026-11-26",
+   "change_bp": 5.4
   },
   {
    "kind": "rate",
@@ -997,15 +999,15 @@
    "code": "IUDLNPY",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 2,
    "revisions": [],
    "first": "2000-01-04",
-   "last_date": "2026-11-25",
-   "last_value": 5.4568,
-   "n": 6798,
-   "age_days": 3,
-   "prev_date": "2026-11-24",
-   "change_bp": 2.2
+   "last_date": "2026-11-27",
+   "last_value": 5.4171,
+   "n": 6800,
+   "age_days": 4,
+   "prev_date": "2026-11-26",
+   "change_bp": -4.1
   },
   {
    "kind": "rate",
@@ -1016,15 +1018,15 @@
    "code": "IUDSRZC",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 2,
    "revisions": [],
    "first": "2000-01-04",
-   "last_date": "2026-11-25",
-   "last_value": 1.5248,
-   "n": 6798,
-   "age_days": 3,
-   "prev_date": "2026-11-24",
-   "change_bp": 1.1
+   "last_date": "2026-11-27",
+   "last_value": 1.639,
+   "n": 6800,
+   "age_days": 4,
+   "prev_date": "2026-11-26",
+   "change_bp": 5.6
   },
   {
    "kind": "rate",
@@ -1035,15 +1037,15 @@
    "code": "IUDMRZC",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 2,
    "revisions": [],
    "first": "2000-01-04",
-   "last_date": "2026-11-25",
-   "last_value": 2.0625,
-   "n": 6798,
-   "age_days": 3,
-   "prev_date": "2026-11-24",
-   "change_bp": -0.5
+   "last_date": "2026-11-27",
+   "last_value": 2.1337,
+   "n": 6800,
+   "age_days": 4,
+   "prev_date": "2026-11-26",
+   "change_bp": 3.8
   },
   {
    "kind": "rate",
@@ -1054,15 +1056,15 @@
    "code": "IUDLRZC",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 2,
    "revisions": [],
    "first": "2000-01-04",
-   "last_date": "2026-11-25",
-   "last_value": 2.4996,
-   "n": 6798,
-   "age_days": 3,
-   "prev_date": "2026-11-24",
-   "change_bp": 0.4
+   "last_date": "2026-11-27",
+   "last_value": 2.5317,
+   "n": 6800,
+   "age_days": 4,
+   "prev_date": "2026-11-26",
+   "change_bp": 1.6
   },
   {
    "kind": "rate",
@@ -1073,15 +1075,15 @@
    "code": "DGS10",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2000-01-03",
-   "last_date": "2026-11-27",
-   "last_value": 4.94,
-   "n": 6729,
+   "last_date": "2026-11-30",
+   "last_value": 4.93,
+   "n": 6730,
    "age_days": 1,
-   "prev_date": "2026-11-25",
-   "change_bp": 9.0
+   "prev_date": "2026-11-27",
+   "change_bp": -1.0
   },
   {
    "kind": "rate",
@@ -1092,15 +1094,15 @@
    "code": "DGS2",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2000-01-03",
-   "last_date": "2026-11-27",
-   "last_value": 4.69,
-   "n": 6729,
+   "last_date": "2026-11-30",
+   "last_value": 4.74,
+   "n": 6730,
    "age_days": 1,
-   "prev_date": "2026-11-25",
-   "change_bp": 8.0
+   "prev_date": "2026-11-27",
+   "change_bp": 5.0
   }
  ]
 }
