@@ -1,4 +1,4 @@
-# Market Picture daily build - 2026-12-05 (2026-12-05 02:59 UTC)
+# Market Picture daily build - 2026-12-05 (2026-12-05 16:30 UTC)
 
 **50 ok, 1 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-04.
 
