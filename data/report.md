@@ -1,4 +1,4 @@
-# Market Picture daily build - 2026-12-08 (2026-12-08 22:00 UTC)
+# Market Picture daily build - 2026-12-09 (2026-12-09 05:59 UTC)
 
 **50 ok, 1 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-08.
 
@@ -29,7 +29,7 @@
 | 5 Sectors | World Industrials | XWIS | ok | yfinance | 2026-12-08 | £62.2100 | -0.75% | 0 | 2012-01-03 |  |
 | 5 Sectors | World Consumer Staples | XWCS | ok | yfinance | 2026-12-08 | £46.2625 | -0.67% | 0 | 2012-01-03 |  |
 | 5 Sectors | World Consumer Discretionary | XWDS | ok | yfinance | 2026-12-08 | £51.9200 | -0.71% | 0 | 2012-01-03 |  |
-| 5 Sectors | World Utilities | XWUS | ok | yfinance | 2026-12-08 | £37.2125 | -0.59% | 0 | 2010-11-22 | history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.26%) |
+| 5 Sectors | World Utilities | XWUS | ok | yfinance | 2026-12-08 | £37.2125 | -0.59% | 0 | 2010-11-22 | history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.25%) |
 | 5 Sectors | World Materials | XSMW | ok | yfinance | 2026-12-08 | £57.9600 | -0.63% | 0 | 2012-01-03 |  |
 | 5 Sectors | World Communication Services | XSSW | ok | yfinance | 2026-12-08 | £24.0300 | -0.22% | 0 | 2012-01-03 |  |
 | 6 Bonds | UK gilts 0-5 years | IGLS | ok | yfinance | 2026-12-08 | £126.2700 | -0.01% | 0 | 2009-04-17 |  |
@@ -53,5 +53,5 @@
 | 7 Rates | 5-year real gilt yield (zero coupon) | IUDSRZC | ok | boe-iadb | 2026-12-04 | 1.56% | -2.1bp | 0 | 2000-01-04 |  |
 | 7 Rates | 10-year real gilt yield (zero coupon) | IUDMRZC | ok | boe-iadb | 2026-12-04 | 2.07% | -5.1bp | 0 | 2000-01-04 |  |
 | 7 Rates | 20-year real gilt yield (zero coupon) | IUDLRZC | ok | boe-iadb | 2026-12-04 | 2.49% | -6.8bp | 0 | 2000-01-04 |  |
-| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-08 | 5.01% | +0.0bp | 1 | 2000-01-03 |  |
-| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-08 | 4.83% | +4.0bp | 1 | 2000-01-03 |  |
+| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-08 | 5.01% | +0.0bp | 0 | 2000-01-03 |  |
+| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-08 | 4.83% | +4.0bp | 0 | 2000-01-03 |  |
