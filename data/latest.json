@@ -1,6 +1,6 @@
 {
  "date": "2026-12-11",
- "run": "2026-12-11 00:31 UTC",
+ "run": "2026-12-11 03:42 UTC",
  "etf_cutoff": "2026-12-10",
  "results": [
   {
@@ -1033,26 +1033,38 @@
    "layer": "7 Rates",
    "id": "real_10y",
    "name": "10-year real gilt yield (zero coupon)",
-   "source": "boe",
+   "source": "boe-iadb",
    "code": "IUDMRZC",
    "flags": [],
-   "status": "failed",
-   "errors": [
-    "boe-iadb: RuntimeError: no rows parsed; first line: <!DOCTYPE html>\r <html lang=\"en\" class=\"no-js\">\r     <head>\r     <meta charset=\"utf-8\">\r     <meta http-equiv=\"Content-t"
-   ]
+   "status": "ok",
+   "added": 0,
+   "revisions": [],
+   "first": "2000-01-04",
+   "last_date": "2026-12-08",
+   "last_value": 2.016,
+   "n": 6807,
+   "age_days": 3,
+   "prev_date": "2026-12-07",
+   "change_bp": -2.2
   },
   {
    "kind": "rate",
    "layer": "7 Rates",
    "id": "real_20y",
    "name": "20-year real gilt yield (zero coupon)",
-   "source": "boe",
+   "source": "boe-iadb",
    "code": "IUDLRZC",
    "flags": [],
-   "status": "failed",
-   "errors": [
-    "boe-iadb: RuntimeError: no rows parsed; first line: <!DOCTYPE html>\r <html lang=\"en\" class=\"no-js\">\r     <head>\r     <meta charset=\"utf-8\">\r     <meta http-equiv=\"Content-t"
-   ]
+   "status": "ok",
+   "added": 0,
+   "revisions": [],
+   "first": "2000-01-04",
+   "last_date": "2026-12-08",
+   "last_value": 2.4307,
+   "n": 6807,
+   "age_days": 3,
+   "prev_date": "2026-12-07",
+   "change_bp": -2.8
   },
   {
    "kind": "rate",
@@ -1063,7 +1075,7 @@
    "code": "DGS10",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-10",
@@ -1082,7 +1094,7 @@
    "code": "DGS2",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-10",

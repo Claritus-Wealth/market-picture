@@ -1,6 +1,6 @@
-# Market Picture daily build - 2026-12-11 (2026-12-11 00:31 UTC)
+# Market Picture daily build - 2026-12-11 (2026-12-11 03:42 UTC)
 
-**48 ok, 1 to check, 2 failed, of 51 series.** ETF prices up to 2026-12-10.
+**50 ok, 1 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-10.
 
 | Layer | Series | Ticker/code | Status | Source | Last date | Last | Change | Added | Stored from | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -51,7 +51,7 @@
 | 7 Rates | 5-year gilt nominal par yield | IUDSNPY | ok | boe-iadb | 2026-12-08 | 4.78% | -1.1bp | 0 | 2000-01-04 |  |
 | 7 Rates | 20-year gilt nominal par yield | IUDLNPY | ok | boe-iadb | 2026-12-08 | 5.42% | -2.8bp | 0 | 2000-01-04 |  |
 | 7 Rates | 5-year real gilt yield (zero coupon) | IUDSRZC | ok | boe-iadb | 2026-12-08 | 1.52% | -1.3bp | 0 | 2000-01-04 |  |
-| 7 Rates | 10-year real gilt yield (zero coupon) | IUDMRZC | failed | boe |  |  |  |  |  | boe-iadb: RuntimeError: no rows parsed; first line: <!DOCTYPE html> <html lang="en" class="no-js">     <head>     <meta charset="utf-8">     <meta http-equiv="Content-t |
-| 7 Rates | 20-year real gilt yield (zero coupon) | IUDLRZC | failed | boe |  |  |  |  |  | boe-iadb: RuntimeError: no rows parsed; first line: <!DOCTYPE html> <html lang="en" class="no-js">     <head>     <meta charset="utf-8">     <meta http-equiv="Content-t |
-| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-10 | 4.93% | +1.0bp | 1 | 2000-01-03 |  |
-| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-10 | 4.78% | +0.0bp | 1 | 2000-01-03 |  |
+| 7 Rates | 10-year real gilt yield (zero coupon) | IUDMRZC | ok | boe-iadb | 2026-12-08 | 2.02% | -2.2bp | 0 | 2000-01-04 |  |
+| 7 Rates | 20-year real gilt yield (zero coupon) | IUDLRZC | ok | boe-iadb | 2026-12-08 | 2.43% | -2.8bp | 0 | 2000-01-04 |  |
+| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-10 | 4.93% | +1.0bp | 0 | 2000-01-03 |  |
+| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-10 | 4.78% | +0.0bp | 0 | 2000-01-03 |  |
