@@ -1,6 +1,6 @@
-# Market Picture daily build - 2026-12-17 (2026-12-17 16:46 UTC)
+# Market Picture daily build - 2026-12-18 (2026-12-18 00:53 UTC)
 
-**51 ok, 0 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-16.
+**51 ok, 0 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-17.
 
 | Layer | Series | Ticker/code | Status | Source | Last date | Last | Change | Added | Stored from | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -53,5 +53,5 @@
 | 7 Rates | 5-year real gilt yield (zero coupon) | IUDSRZC | ok | boe-iadb | 2026-12-15 | 1.46% | -4.2bp | 0 | 2000-01-04 |  |
 | 7 Rates | 10-year real gilt yield (zero coupon) | IUDMRZC | ok | boe-iadb | 2026-12-15 | 1.94% | -3.3bp | 0 | 2000-01-04 |  |
 | 7 Rates | 20-year real gilt yield (zero coupon) | IUDLRZC | ok | boe-iadb | 2026-12-15 | 2.40% | -1.1bp | 0 | 2000-01-04 |  |
-| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-16 | 4.90% | +6.0bp | 0 | 2000-01-03 |  |
-| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-16 | 4.71% | +4.0bp | 0 | 2000-01-03 |  |
+| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-17 | 4.99% | +9.0bp | 1 | 2000-01-03 |  |
+| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-17 | 4.81% | +10.0bp | 1 | 2000-01-03 |  |
