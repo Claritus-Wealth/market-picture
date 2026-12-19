@@ -1,6 +1,6 @@
 {
  "date": "2026-12-19",
- "run": "2026-12-19 00:47 UTC",
+ "run": "2026-12-19 13:29 UTC",
  "etf_cutoff": "2026-12-18",
  "results": [
   {
@@ -1071,7 +1071,7 @@
    "code": "DGS10",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-18",
@@ -1090,7 +1090,7 @@
    "code": "DGS2",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-18",
