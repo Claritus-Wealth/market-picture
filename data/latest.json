@@ -1,7 +1,7 @@
 {
- "date": "2026-12-18",
- "run": "2026-12-18 16:25 UTC",
- "etf_cutoff": "2026-12-17",
+ "date": "2026-12-19",
+ "run": "2026-12-19 00:47 UTC",
+ "etf_cutoff": "2026-12-18",
  "results": [
   {
    "kind": "etf",
@@ -21,7 +21,7 @@
    "last_date": "2026-12-17",
    "last_value": 107.06,
    "n": 4353,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 2.942
   },
@@ -43,7 +43,7 @@
    "last_date": "2026-12-17",
    "last_value": 89.45,
    "n": 3828,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 3.029
   },
@@ -65,7 +65,7 @@
    "last_date": "2026-12-17",
    "last_value": 37.47,
    "n": 3167,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 3.623
   },
@@ -87,7 +87,7 @@
    "last_date": "2026-12-17",
    "last_value": 10.296,
    "n": 4538,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 0.903
   },
@@ -109,7 +109,7 @@
    "last_date": "2026-12-17",
    "last_value": 92.580002,
    "n": 3740,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 1.026
   },
@@ -131,7 +131,7 @@
    "last_date": "2026-12-17",
    "last_value": 605.56,
    "n": 4189,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 3.336
   },
@@ -153,7 +153,7 @@
    "last_date": "2026-12-17",
    "last_value": 41.0,
    "n": 3087,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 1.01
   },
@@ -175,7 +175,7 @@
    "last_date": "2026-12-17",
    "last_value": 59.82,
    "n": 4353,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 3.182
   },
@@ -197,7 +197,7 @@
    "last_date": "2026-12-17",
    "last_value": 173.52,
    "n": 4278,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 1.326
   },
@@ -219,7 +219,7 @@
    "last_date": "2026-12-17",
    "last_value": 29.432501,
    "n": 3432,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 2.499
   },
@@ -241,7 +241,7 @@
    "last_date": "2026-12-17",
    "last_value": 80.26,
    "n": 4533,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 5.546
   },
@@ -263,7 +263,7 @@
    "last_date": "2026-12-17",
    "last_value": 127.96,
    "n": 4537,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 8.666
   },
@@ -285,7 +285,7 @@
    "last_date": "2026-12-17",
    "last_value": 22.26,
    "n": 4538,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 0.992
   },
@@ -307,7 +307,7 @@
    "last_date": "2026-12-17",
    "last_value": 58.29,
    "n": 3083,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 2.732
   },
@@ -329,7 +329,7 @@
    "last_date": "2026-12-17",
    "last_value": 66.27,
    "n": 3083,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 2.569
   },
@@ -351,7 +351,7 @@
    "last_date": "2026-12-17",
    "last_value": 77.89,
    "n": 3083,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 3.234
   },
@@ -373,7 +373,7 @@
    "last_date": "2026-12-17",
    "last_value": 7.664,
    "n": 2205,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 2.119
   },
@@ -395,7 +395,7 @@
    "last_date": "2026-12-17",
    "last_value": 1224.9,
    "n": 4262,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 4.89
   },
@@ -417,7 +417,7 @@
    "last_date": "2026-12-17",
    "last_value": 99.040001,
    "n": 3751,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 6.084
   },
@@ -439,7 +439,7 @@
    "last_date": "2026-12-17",
    "last_value": 50.924999,
    "n": 3751,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 0.444
   },
@@ -461,7 +461,7 @@
    "last_date": "2026-12-17",
    "last_value": 55.345001,
    "n": 3751,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 2.415
   },
@@ -483,7 +483,7 @@
    "last_date": "2026-12-17",
    "last_value": 34.477501,
    "n": 3998,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 1.681
   },
@@ -505,7 +505,7 @@
    "last_date": "2026-12-17",
    "last_value": 62.400002,
    "n": 3751,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 2.379
   },
@@ -527,7 +527,7 @@
    "last_date": "2026-12-17",
    "last_value": 44.822498,
    "n": 3751,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": -0.923
   },
@@ -549,7 +549,7 @@
    "last_date": "2026-12-17",
    "last_value": 52.075001,
    "n": 3752,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 2.138
   },
@@ -573,7 +573,7 @@
    "last_date": "2026-12-17",
    "last_value": 36.764999,
    "n": 4027,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 1.093
   },
@@ -595,7 +595,7 @@
    "last_date": "2026-12-17",
    "last_value": 55.959999,
    "n": 3751,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 1.46
   },
@@ -617,7 +617,7 @@
    "last_date": "2026-12-17",
    "last_value": 24.68,
    "n": 3751,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 3.556
   },
@@ -639,7 +639,7 @@
    "last_date": "2026-12-17",
    "last_value": 126.940002,
    "n": 4466,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": -0.11
   },
@@ -661,7 +661,7 @@
    "last_date": "2026-12-17",
    "last_value": 9.595,
    "n": 4792,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": -0.518
   },
@@ -683,7 +683,7 @@
    "last_date": "2026-12-17",
    "last_value": 34.0,
    "n": 3686,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": -0.73
   },
@@ -705,7 +705,7 @@
    "last_date": "2026-12-17",
    "last_value": 10.652,
    "n": 4792,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": -0.69
   },
@@ -727,7 +727,7 @@
    "last_date": "2026-12-17",
    "last_value": 118.059998,
    "n": 4792,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": -0.303
   },
@@ -749,7 +749,7 @@
    "last_date": "2026-12-17",
    "last_value": 85.260002,
    "n": 3390,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 0.223
   },
@@ -771,7 +771,7 @@
    "last_date": "2026-12-17",
    "last_value": 3.589,
    "n": 2210,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": -0.094
   },
@@ -793,7 +793,7 @@
    "last_date": "2026-12-17",
    "last_value": 4.5815,
    "n": 2293,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": -0.348
   },
@@ -815,7 +815,7 @@
    "last_date": "2026-12-17",
    "last_value": 4.5405,
    "n": 2222,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": -0.165
   },
@@ -837,7 +837,7 @@
    "last_date": "2026-12-17",
    "last_value": 24.64,
    "n": 3805,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": -0.394
   },
@@ -859,7 +859,7 @@
    "last_date": "2026-12-17",
    "last_value": 33.91188,
    "n": 2080,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 0.283
   },
@@ -881,7 +881,7 @@
    "last_date": "2026-12-17",
    "last_value": 6.43,
    "n": 922,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 0.218
   },
@@ -903,7 +903,7 @@
    "last_date": "2026-12-17",
    "last_value": 19.1025,
    "n": 4537,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 0.831
   },
@@ -925,7 +925,7 @@
    "last_date": "2026-12-17",
    "last_value": 67.925003,
    "n": 2404,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_pct": 2.878
   },
@@ -944,7 +944,7 @@
    "last_date": "2026-12-17",
    "last_value": 4.0,
    "n": 6814,
-   "age_days": 1,
+   "age_days": 2,
    "prev_date": "2026-12-16",
    "change_bp": 0.0
   },
@@ -963,7 +963,7 @@
    "last_date": "2026-12-16",
    "last_value": 4.9287,
    "n": 6813,
-   "age_days": 2,
+   "age_days": 3,
    "prev_date": "2026-12-15",
    "change_bp": -0.9
   },
@@ -982,7 +982,7 @@
    "last_date": "2026-12-16",
    "last_value": 4.5737,
    "n": 6813,
-   "age_days": 2,
+   "age_days": 3,
    "prev_date": "2026-12-15",
    "change_bp": -3.1
   },
@@ -1001,7 +1001,7 @@
    "last_date": "2026-12-16",
    "last_value": 5.3377,
    "n": 6813,
-   "age_days": 2,
+   "age_days": 3,
    "prev_date": "2026-12-15",
    "change_bp": 1.8
   },
@@ -1020,7 +1020,7 @@
    "last_date": "2026-12-16",
    "last_value": 1.3692,
    "n": 6813,
-   "age_days": 2,
+   "age_days": 3,
    "prev_date": "2026-12-15",
    "change_bp": -8.8
   },
@@ -1039,7 +1039,7 @@
    "last_date": "2026-12-16",
    "last_value": 1.8919,
    "n": 6813,
-   "age_days": 2,
+   "age_days": 3,
    "prev_date": "2026-12-15",
    "change_bp": -5.3
   },
@@ -1058,7 +1058,7 @@
    "last_date": "2026-12-16",
    "last_value": 2.3822,
    "n": 6813,
-   "age_days": 2,
+   "age_days": 3,
    "prev_date": "2026-12-15",
    "change_bp": -1.5
   },
@@ -1071,15 +1071,15 @@
    "code": "DGS10",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2000-01-03",
-   "last_date": "2026-12-17",
-   "last_value": 4.99,
-   "n": 6743,
+   "last_date": "2026-12-18",
+   "last_value": 4.98,
+   "n": 6744,
    "age_days": 1,
-   "prev_date": "2026-12-16",
-   "change_bp": 9.0
+   "prev_date": "2026-12-17",
+   "change_bp": -1.0
   },
   {
    "kind": "rate",
@@ -1090,15 +1090,15 @@
    "code": "DGS2",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2000-01-03",
-   "last_date": "2026-12-17",
+   "last_date": "2026-12-18",
    "last_value": 4.81,
-   "n": 6743,
+   "n": 6744,
    "age_days": 1,
-   "prev_date": "2026-12-16",
-   "change_bp": 10.0
+   "prev_date": "2026-12-17",
+   "change_bp": 0.0
   }
  ]
 }
