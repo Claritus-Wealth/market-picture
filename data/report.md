@@ -1,6 +1,6 @@
-# Market Picture daily build - 2026-12-19 (2026-12-19 15:32 UTC)
+# Market Picture daily build - 2026-12-22 (2026-12-22 02:48 UTC)
 
-**51 ok, 0 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-18.
+**51 ok, 0 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-21.
 
 | Layer | Series | Ticker/code | Status | Source | Last date | Last | Change | Added | Stored from | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -46,12 +46,12 @@
 | 6 Bonds | Euro high yield, BB-rated (GBP hedged; history from Apr 2023) | EHYG | ok | yfinance | 2026-12-17 | £6.4300 | +0.22% | 0 | 2023-04-28 |  |
 | 8 Real assets | Developed markets property | IWDP | ok | yfinance | 2026-12-17 | £19.1025 | +0.83% | 0 | 2009-01-02 |  |
 | 8 Real assets | Gold miners | GDGB | ok | yfinance | 2026-12-17 | £67.9250 | +2.88% | 0 | 2017-06-14 |  |
-| 7 Rates | Bank Rate | IUDBEDR | ok | boe-iadb | 2026-12-17 | 4.00% | +0.0bp | 0 | 2000-01-04 |  |
-| 7 Rates | 10-year gilt nominal par yield | IUDMNPY | ok | boe-iadb | 2026-12-16 | 4.93% | -0.9bp | 0 | 2000-01-04 |  |
-| 7 Rates | 5-year gilt nominal par yield | IUDSNPY | ok | boe-iadb | 2026-12-16 | 4.57% | -3.1bp | 0 | 2000-01-04 |  |
-| 7 Rates | 20-year gilt nominal par yield | IUDLNPY | ok | boe-iadb | 2026-12-16 | 5.34% | +1.8bp | 0 | 2000-01-04 |  |
-| 7 Rates | 5-year real gilt yield (zero coupon) | IUDSRZC | ok | boe-iadb | 2026-12-16 | 1.37% | -8.8bp | 0 | 2000-01-04 |  |
-| 7 Rates | 10-year real gilt yield (zero coupon) | IUDMRZC | ok | boe-iadb | 2026-12-16 | 1.89% | -5.3bp | 0 | 2000-01-04 |  |
-| 7 Rates | 20-year real gilt yield (zero coupon) | IUDLRZC | ok | boe-iadb | 2026-12-16 | 2.38% | -1.5bp | 0 | 2000-01-04 |  |
-| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-18 | 4.98% | -1.0bp | 0 | 2000-01-03 |  |
-| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-18 | 4.81% | +0.0bp | 0 | 2000-01-03 |  |
+| 7 Rates | Bank Rate | IUDBEDR | ok | boe-iadb | 2026-12-18 | 4.00% | +0.0bp | 1 | 2000-01-04 |  |
+| 7 Rates | 10-year gilt nominal par yield | IUDMNPY | ok | boe-iadb | 2026-12-17 | 5.00% | +7.1bp | 1 | 2000-01-04 |  |
+| 7 Rates | 5-year gilt nominal par yield | IUDSNPY | ok | boe-iadb | 2026-12-17 | 4.64% | +6.1bp | 1 | 2000-01-04 |  |
+| 7 Rates | 20-year gilt nominal par yield | IUDLNPY | ok | boe-iadb | 2026-12-17 | 5.40% | +6.0bp | 1 | 2000-01-04 |  |
+| 7 Rates | 5-year real gilt yield (zero coupon) | IUDSRZC | ok | boe-iadb | 2026-12-17 | 1.38% | +1.2bp | 1 | 2000-01-04 |  |
+| 7 Rates | 10-year real gilt yield (zero coupon) | IUDMRZC | ok | boe-iadb | 2026-12-17 | 1.93% | +3.6bp | 1 | 2000-01-04 |  |
+| 7 Rates | 20-year real gilt yield (zero coupon) | IUDLRZC | ok | boe-iadb | 2026-12-17 | 2.42% | +3.4bp | 1 | 2000-01-04 |  |
+| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-21 | 5.02% | +4.0bp | 1 | 2000-01-03 |  |
+| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-21 | 4.86% | +5.0bp | 1 | 2000-01-03 |  |
