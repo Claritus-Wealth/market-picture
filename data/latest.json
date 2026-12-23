@@ -1,6 +1,6 @@
 {
  "date": "2026-12-23",
- "run": "2026-12-23 01:32 UTC",
+ "run": "2026-12-23 15:04 UTC",
  "etf_cutoff": "2026-12-22",
  "results": [
   {
@@ -444,20 +444,21 @@
    "yahoo": "XXTW.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "move over 25% on 2026-12-21 - possible pence/pounds glitch",
+    "no price for weekday(s) 2026-12-18"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2012-01-03",
    "last_date": "2026-12-22",
    "last_value": 99.419998,
-   "n": 3752,
+   "n": 3753,
    "age_days": 1,
-   "prev_date": "2026-12-17",
-   "change_pct": 0.384
+   "prev_date": "2026-12-21",
+   "change_pct": -23.781
   },
   {
    "kind": "etf",
@@ -468,20 +469,21 @@
    "yahoo": "XWHS.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "move over 25% on 2026-12-21 - possible pence/pounds glitch",
+    "no price for weekday(s) 2026-12-18"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2012-01-03",
    "last_date": "2026-12-22",
    "last_value": 51.490002,
-   "n": 3752,
+   "n": 3753,
    "age_days": 1,
-   "prev_date": "2026-12-17",
-   "change_pct": 1.109
+   "prev_date": "2026-12-21",
+   "change_pct": -21.425
   },
   {
    "kind": "etf",
@@ -516,20 +518,21 @@
    "yahoo": "XWFS.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "move over 25% on 2026-12-21 - possible pence/pounds glitch",
+    "no price for weekday(s) 2026-12-18"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2011-01-04",
    "last_date": "2026-12-22",
    "last_value": 35.305,
-   "n": 3999,
+   "n": 4000,
    "age_days": 1,
-   "prev_date": "2026-12-17",
-   "change_pct": 2.4
+   "prev_date": "2026-12-21",
+   "change_pct": -21.402
   },
   {
    "kind": "etf",
@@ -540,20 +543,21 @@
    "yahoo": "XWIS.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "move over 25% on 2026-12-21 - possible pence/pounds glitch",
+    "no price for weekday(s) 2026-12-18"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2012-01-03",
    "last_date": "2026-12-22",
    "last_value": 63.735001,
-   "n": 3752,
+   "n": 3753,
    "age_days": 1,
-   "prev_date": "2026-12-17",
-   "change_pct": 2.139
+   "prev_date": "2026-12-21",
+   "change_pct": -21.949
   },
   {
    "kind": "etf",
@@ -564,20 +568,21 @@
    "yahoo": "XWCS.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "move over 25% on 2026-12-21 - possible pence/pounds glitch",
+    "no price for weekday(s) 2026-12-18"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2012-01-03",
    "last_date": "2026-12-22",
    "last_value": 45.369999,
-   "n": 3752,
+   "n": 3753,
    "age_days": 1,
-   "prev_date": "2026-12-17",
-   "change_pct": 1.221
+   "prev_date": "2026-12-21",
+   "change_pct": -21.286
   },
   {
    "kind": "etf",
@@ -588,20 +593,21 @@
    "yahoo": "XWDS.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "move over 25% on 2026-12-21 - possible pence/pounds glitch",
+    "no price for weekday(s) 2026-12-18"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2012-01-03",
    "last_date": "2026-12-22",
    "last_value": 53.790001,
-   "n": 3753,
+   "n": 3754,
    "age_days": 1,
-   "prev_date": "2026-12-17",
-   "change_pct": 3.293
+   "prev_date": "2026-12-21",
+   "change_pct": -21.421
   },
   {
    "kind": "etf",
@@ -613,20 +619,21 @@
    "dist": false,
    "flags": [
     "history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.25%)",
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "move over 25% on 2026-12-21 - possible pence/pounds glitch",
+    "no price for weekday(s) 2026-12-18"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2010-11-22",
    "last_date": "2026-12-22",
    "last_value": 37.387501,
-   "n": 4028,
+   "n": 4029,
    "age_days": 1,
-   "prev_date": "2026-12-17",
-   "change_pct": 1.693
+   "prev_date": "2026-12-21",
+   "change_pct": -21.185
   },
   {
    "kind": "etf",
@@ -637,20 +644,21 @@
    "yahoo": "XSMW.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "move over 25% on 2026-12-21 - possible pence/pounds glitch",
+    "no price for weekday(s) 2026-12-18"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2012-01-03",
    "last_date": "2026-12-22",
    "last_value": 56.639999,
-   "n": 3752,
+   "n": 3753,
    "age_days": 1,
-   "prev_date": "2026-12-17",
-   "change_pct": 1.215
+   "prev_date": "2026-12-21",
+   "change_pct": -21.961
   },
   {
    "kind": "etf",
@@ -661,20 +669,21 @@
    "yahoo": "XSSW.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "move over 25% on 2026-12-21 - possible pence/pounds glitch",
+    "no price for weekday(s) 2026-12-18"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2012-01-03",
    "last_date": "2026-12-22",
    "last_value": 25.709999,
-   "n": 3752,
+   "n": 3753,
    "age_days": 1,
-   "prev_date": "2026-12-17",
-   "change_pct": 4.173
+   "prev_date": "2026-12-21",
+   "change_pct": -21.591
   },
   {
    "kind": "etf",
@@ -901,20 +910,20 @@
    "yahoo": "XGIG.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2011-11-25",
    "last_date": "2026-12-22",
    "last_value": 24.7425,
-   "n": 3806,
+   "n": 3807,
    "age_days": 1,
-   "prev_date": "2026-12-17",
-   "change_pct": 0.416
+   "prev_date": "2026-12-21",
+   "change_pct": 0.097
   },
   {
    "kind": "etf",
@@ -925,20 +934,20 @@
    "yahoo": "AT1S.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2018-09-25",
    "last_date": "2026-12-22",
    "last_value": 33.83686,
-   "n": 2081,
+   "n": 2082,
    "age_days": 1,
-   "prev_date": "2026-12-17",
-   "change_pct": -0.221
+   "prev_date": "2026-12-21",
+   "change_pct": -0.012
   },
   {
    "kind": "etf",
@@ -1021,14 +1030,14 @@
    "code": "IUDBEDR",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2000-01-04",
-   "last_date": "2026-12-21",
+   "last_date": "2026-12-22",
    "last_value": 4.0,
-   "n": 6816,
-   "age_days": 2,
-   "prev_date": "2026-12-18",
+   "n": 6817,
+   "age_days": 1,
+   "prev_date": "2026-12-21",
    "change_bp": 0.0
   },
   {
@@ -1154,7 +1163,7 @@
    "code": "DGS10",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-22",
@@ -1173,7 +1182,7 @@
    "code": "DGS2",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-22",

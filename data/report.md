@@ -1,6 +1,6 @@
-# Market Picture daily build - 2026-12-23 (2026-12-23 01:32 UTC)
+# Market Picture daily build - 2026-12-23 (2026-12-23 15:04 UTC)
 
-**51 ok, 0 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-22.
+**42 ok, 9 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-22.
 
 | Layer | Series | Ticker/code | Status | Source | Last date | Last | Change | Added | Stored from | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -22,16 +22,16 @@
 | 4 Style and size | World Momentum | IWFM | ok | yfinance | 2026-12-22 | £78.2900 | +0.51% | 0 | 2014-10-06 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 4 Style and size | World Small Cap | WLDS | ok | yfinance | 2026-12-22 | £7.7410 | +1.00% | 0 | 2018-03-27 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 4 Style and size | Nasdaq 100 (growth stand-in, candidate) | CNX1 | ok | yfinance | 2026-12-22 | £1231.6500 | +0.55% | 0 | 2010-01-26 | no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 5 Sectors | World Information Technology | XXTW | ok | yfinance | 2026-12-22 | £99.4200 | +0.38% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 5 Sectors | World Health Care | XWHS | ok | yfinance | 2026-12-22 | £51.4900 | +1.11% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18, 2026-12-21 |
+| 5 Sectors | World Information Technology | XXTW | check | yfinance | 2026-12-22 | £99.4200 | -23.78% | 1 | 2012-01-03 | move over 25% on 2026-12-21 - possible pence/pounds glitch; no price for weekday(s) 2026-12-18 |
+| 5 Sectors | World Health Care | XWHS | check | yfinance | 2026-12-22 | £51.4900 | -21.43% | 1 | 2012-01-03 | move over 25% on 2026-12-21 - possible pence/pounds glitch; no price for weekday(s) 2026-12-18 |
 | 5 Sectors | World Energy | XWES | ok | yfinance | 2026-12-22 | £58.4850 | +5.67% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 5 Sectors | World Financials | XWFS | ok | yfinance | 2026-12-22 | £35.3050 | +2.40% | 0 | 2011-01-04 | no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 5 Sectors | World Industrials | XWIS | ok | yfinance | 2026-12-22 | £63.7350 | +2.14% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 5 Sectors | World Consumer Staples | XWCS | ok | yfinance | 2026-12-22 | £45.3700 | +1.22% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 5 Sectors | World Consumer Discretionary | XWDS | ok | yfinance | 2026-12-22 | £53.7900 | +3.29% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 5 Sectors | World Utilities | XWUS | ok | yfinance | 2026-12-22 | £37.3875 | +1.69% | 0 | 2010-11-22 | history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.25%); no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 5 Sectors | World Materials | XSMW | ok | yfinance | 2026-12-22 | £56.6400 | +1.22% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 5 Sectors | World Communication Services | XSSW | ok | yfinance | 2026-12-22 | £25.7100 | +4.17% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18, 2026-12-21 |
+| 5 Sectors | World Financials | XWFS | check | yfinance | 2026-12-22 | £35.3050 | -21.40% | 1 | 2011-01-04 | move over 25% on 2026-12-21 - possible pence/pounds glitch; no price for weekday(s) 2026-12-18 |
+| 5 Sectors | World Industrials | XWIS | check | yfinance | 2026-12-22 | £63.7350 | -21.95% | 1 | 2012-01-03 | move over 25% on 2026-12-21 - possible pence/pounds glitch; no price for weekday(s) 2026-12-18 |
+| 5 Sectors | World Consumer Staples | XWCS | check | yfinance | 2026-12-22 | £45.3700 | -21.29% | 1 | 2012-01-03 | move over 25% on 2026-12-21 - possible pence/pounds glitch; no price for weekday(s) 2026-12-18 |
+| 5 Sectors | World Consumer Discretionary | XWDS | check | yfinance | 2026-12-22 | £53.7900 | -21.42% | 1 | 2012-01-03 | move over 25% on 2026-12-21 - possible pence/pounds glitch; no price for weekday(s) 2026-12-18 |
+| 5 Sectors | World Utilities | XWUS | check | yfinance | 2026-12-22 | £37.3875 | -21.18% | 1 | 2010-11-22 | history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.25%); move over 25% on 2026-12-21 - possible pence/pounds glitch; no price for weekday(s) 2026-12-18 |
+| 5 Sectors | World Materials | XSMW | check | yfinance | 2026-12-22 | £56.6400 | -21.96% | 1 | 2012-01-03 | move over 25% on 2026-12-21 - possible pence/pounds glitch; no price for weekday(s) 2026-12-18 |
+| 5 Sectors | World Communication Services | XSSW | check | yfinance | 2026-12-22 | £25.7100 | -21.59% | 1 | 2012-01-03 | move over 25% on 2026-12-21 - possible pence/pounds glitch; no price for weekday(s) 2026-12-18 |
 | 6 Bonds | UK gilts 0-5 years | IGLS | ok | yfinance | 2026-12-22 | £127.0950 | +0.12% | 0 | 2009-04-17 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 6 Bonds | UK gilts all maturities | IGLT | ok | yfinance | 2026-12-22 | £9.6200 | +0.26% | 0 | 2008-01-02 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 6 Bonds | UK gilts over 15 years | GLTL | ok | yfinance | 2026-12-22 | £34.1100 | +0.32% | 0 | 2012-05-17 | no price for weekday(s) 2026-12-18, 2026-12-21 |
@@ -41,17 +41,17 @@
 | 6 Bonds | EM debt, hard currency (GBP hedged) | EMHG | ok | yfinance | 2026-12-22 | £3.6000 | +0.31% | 0 | 2018-03-21 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 6 Bonds | Global aggregate bonds (GBP hedged) | AGBP | ok | yfinance | 2026-12-22 | £4.5675 | -0.31% | 0 | 2017-11-21 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 6 Bonds | Short-dated US inflation-linked 0-5 years (GBP hedged) | TI5G | ok | yfinance | 2026-12-22 | £4.5468 | +0.14% | 0 | 2018-03-05 | no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 6 Bonds | Global inflation-linked government bonds (GBP hedged) | XGIG | ok | yfinance | 2026-12-22 | £24.7425 | +0.42% | 0 | 2011-11-25 | no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 6 Bonds | Bank AT1 / CoCo bonds (GBP hedged) | AT1S | ok | yfinance | 2026-12-22 | £33.8369 | -0.22% | 0 | 2018-09-25 | no price for weekday(s) 2026-12-18, 2026-12-21 |
+| 6 Bonds | Global inflation-linked government bonds (GBP hedged) | XGIG | ok | yfinance | 2026-12-22 | £24.7425 | +0.10% | 1 | 2011-11-25 | no price for weekday(s) 2026-12-18 |
+| 6 Bonds | Bank AT1 / CoCo bonds (GBP hedged) | AT1S | ok | yfinance | 2026-12-22 | £33.8369 | -0.01% | 1 | 2018-09-25 | no price for weekday(s) 2026-12-18 |
 | 6 Bonds | Euro high yield, BB-rated (GBP hedged; history from Apr 2023) | EHYG | ok | yfinance | 2026-12-22 | £6.4540 | +0.37% | 0 | 2023-04-28 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 8 Real assets | Developed markets property | IWDP | ok | yfinance | 2026-12-22 | £19.2825 | +0.94% | 0 | 2009-01-02 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 8 Real assets | Gold miners | GDGB | ok | yfinance | 2026-12-22 | £68.0000 | +0.11% | 0 | 2017-06-14 | no price for weekday(s) 2026-12-18, 2026-12-21 |
-| 7 Rates | Bank Rate | IUDBEDR | ok | boe-iadb | 2026-12-21 | 4.00% | +0.0bp | 0 | 2000-01-04 |  |
+| 7 Rates | Bank Rate | IUDBEDR | ok | boe-iadb | 2026-12-22 | 4.00% | +0.0bp | 1 | 2000-01-04 |  |
 | 7 Rates | 10-year gilt nominal par yield | IUDMNPY | ok | boe-iadb | 2026-12-17 | 5.00% | +7.1bp | 0 | 2000-01-04 |  |
 | 7 Rates | 5-year gilt nominal par yield | IUDSNPY | ok | boe-iadb | 2026-12-17 | 4.64% | +6.1bp | 0 | 2000-01-04 |  |
 | 7 Rates | 20-year gilt nominal par yield | IUDLNPY | ok | boe-iadb | 2026-12-17 | 5.40% | +6.0bp | 0 | 2000-01-04 |  |
 | 7 Rates | 5-year real gilt yield (zero coupon) | IUDSRZC | ok | boe-iadb | 2026-12-17 | 1.38% | +1.2bp | 0 | 2000-01-04 |  |
 | 7 Rates | 10-year real gilt yield (zero coupon) | IUDMRZC | ok | boe-iadb | 2026-12-17 | 1.93% | +3.6bp | 0 | 2000-01-04 |  |
 | 7 Rates | 20-year real gilt yield (zero coupon) | IUDLRZC | ok | boe-iadb | 2026-12-17 | 2.42% | +3.4bp | 0 | 2000-01-04 |  |
-| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-22 | 5.02% | +0.0bp | 1 | 2000-01-03 |  |
-| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-22 | 4.85% | -1.0bp | 1 | 2000-01-03 |  |
+| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-22 | 5.02% | +0.0bp | 0 | 2000-01-03 |  |
+| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-22 | 4.85% | -1.0bp | 0 | 2000-01-03 |  |
