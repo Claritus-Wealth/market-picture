@@ -1,6 +1,6 @@
 {
  "date": "2026-12-24",
- "run": "2026-12-24 01:39 UTC",
+ "run": "2026-12-24 15:00 UTC",
  "etf_cutoff": "2026-12-23",
  "results": [
   {
@@ -612,7 +612,7 @@
    "yahoo": "XWUS.L",
    "dist": false,
    "flags": [
-    "history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.25%)",
+    "history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.26%)",
     "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
@@ -1021,14 +1021,14 @@
    "code": "IUDBEDR",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2000-01-04",
-   "last_date": "2026-12-22",
+   "last_date": "2026-12-23",
    "last_value": 4.0,
-   "n": 6817,
-   "age_days": 2,
-   "prev_date": "2026-12-21",
+   "n": 6818,
+   "age_days": 1,
+   "prev_date": "2026-12-22",
    "change_bp": 0.0
   },
   {
@@ -1154,7 +1154,7 @@
    "code": "DGS10",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-23",
@@ -1173,7 +1173,7 @@
    "code": "DGS2",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-23",
