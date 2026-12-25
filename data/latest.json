@@ -1,6 +1,6 @@
 {
  "date": "2026-12-25",
- "run": "2026-12-25 01:31 UTC",
+ "run": "2026-12-25 15:01 UTC",
  "etf_cutoff": "2026-12-24",
  "results": [
   {
@@ -612,7 +612,7 @@
    "yahoo": "XWUS.L",
    "dist": false,
    "flags": [
-    "history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.26%)",
+    "history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.25%)",
     "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
@@ -930,15 +930,15 @@
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2018-09-25",
-   "last_date": "2026-12-23",
-   "last_value": 33.844951,
-   "n": 2083,
-   "age_days": 2,
-   "prev_date": "2026-12-22",
-   "change_pct": 0.024
+   "last_date": "2026-12-24",
+   "last_value": 33.90439,
+   "n": 2084,
+   "age_days": 1,
+   "prev_date": "2026-12-23",
+   "change_pct": 0.176
   },
   {
    "kind": "etf",
@@ -1166,7 +1166,7 @@
    "code": "DGS10",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-24",
@@ -1185,7 +1185,7 @@
    "code": "DGS2",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-24",

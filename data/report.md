@@ -1,4 +1,4 @@
-# Market Picture daily build - 2026-12-25 (2026-12-25 01:31 UTC)
+# Market Picture daily build - 2026-12-25 (2026-12-25 15:01 UTC)
 
 **45 ok, 6 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-24.
 
@@ -29,7 +29,7 @@
 | 5 Sectors | World Industrials | XWIS | ok | yfinance | 2026-12-24 | £64.7350 | +0.51% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18 |
 | 5 Sectors | World Consumer Staples | XWCS | ok | yfinance | 2026-12-24 | £45.7450 | -0.08% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18 |
 | 5 Sectors | World Consumer Discretionary | XWDS | ok | yfinance | 2026-12-24 | £54.3100 | +0.57% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18 |
-| 5 Sectors | World Utilities | XWUS | ok | yfinance | 2026-12-24 | £37.7000 | +0.13% | 0 | 2010-11-22 | history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.26%); no price for weekday(s) 2026-12-18 |
+| 5 Sectors | World Utilities | XWUS | ok | yfinance | 2026-12-24 | £37.7000 | +0.13% | 0 | 2010-11-22 | history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.25%); no price for weekday(s) 2026-12-18 |
 | 5 Sectors | World Materials | XSMW | ok | yfinance | 2026-12-24 | £57.5200 | +0.65% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18 |
 | 5 Sectors | World Communication Services | XSSW | ok | yfinance | 2026-12-24 | £25.9875 | +0.32% | 0 | 2012-01-03 | no price for weekday(s) 2026-12-18 |
 | 6 Bonds | UK gilts 0-5 years | IGLS | ok | yfinance | 2026-12-24 | £127.0400 | -0.02% | 0 | 2009-04-17 | no price for weekday(s) 2026-12-18, 2026-12-21 |
@@ -42,7 +42,7 @@
 | 6 Bonds | Global aggregate bonds (GBP hedged) | AGBP | ok | yfinance | 2026-12-24 | £4.5697 | +0.02% | 0 | 2017-11-21 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 6 Bonds | Short-dated US inflation-linked 0-5 years (GBP hedged) | TI5G | ok | yfinance | 2026-12-24 | £4.5477 | +0.10% | 0 | 2018-03-05 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 6 Bonds | Global inflation-linked government bonds (GBP hedged) | XGIG | ok | yfinance | 2026-12-24 | £24.9500 | +1.11% | 0 | 2011-11-25 | no price for weekday(s) 2026-12-18 |
-| 6 Bonds | Bank AT1 / CoCo bonds (GBP hedged) | AT1S | ok | yfinance | 2026-12-23 | £33.8450 | +0.02% | 0 | 2018-09-25 | no price for weekday(s) 2026-12-18 |
+| 6 Bonds | Bank AT1 / CoCo bonds (GBP hedged) | AT1S | ok | yfinance | 2026-12-24 | £33.9044 | +0.18% | 1 | 2018-09-25 | no price for weekday(s) 2026-12-18 |
 | 6 Bonds | Euro high yield, BB-rated (GBP hedged; history from Apr 2023) | EHYG | ok | yfinance | 2026-12-24 | £6.4640 | +0.20% | 0 | 2023-04-28 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 8 Real assets | Developed markets property | IWDP | ok | yfinance | 2026-12-24 | £19.5400 | +0.39% | 0 | 2009-01-02 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 8 Real assets | Gold miners | GDGB | ok | yfinance | 2026-12-24 | £69.8600 | +2.27% | 0 | 2017-06-14 | no price for weekday(s) 2026-12-18, 2026-12-21 |
@@ -53,5 +53,5 @@
 | 7 Rates | 5-year real gilt yield (zero coupon) | IUDSRZC | check | boe-iadb | 2026-12-17 | 1.38% | +1.2bp | 0 | 2000-01-04 | latest 8 days old |
 | 7 Rates | 10-year real gilt yield (zero coupon) | IUDMRZC | check | boe-iadb | 2026-12-17 | 1.93% | +3.6bp | 0 | 2000-01-04 | latest 8 days old |
 | 7 Rates | 20-year real gilt yield (zero coupon) | IUDLRZC | check | boe-iadb | 2026-12-17 | 2.42% | +3.4bp | 0 | 2000-01-04 | latest 8 days old |
-| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-24 | 5.04% | +1.0bp | 1 | 2000-01-03 |  |
-| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-24 | 4.85% | -1.0bp | 1 | 2000-01-03 |  |
+| 7 Rates | US 10-year Treasury yield | DGS10 | ok | us-treasury | 2026-12-24 | 5.04% | +1.0bp | 0 | 2000-01-03 |  |
+| 7 Rates | US 2-year Treasury yield | DGS2 | ok | us-treasury | 2026-12-24 | 4.85% | -1.0bp | 0 | 2000-01-03 |  |
