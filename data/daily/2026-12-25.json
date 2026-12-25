@@ -1,7 +1,7 @@
 {
  "date": "2026-12-25",
- "run": "2026-12-25 15:01 UTC",
- "etf_cutoff": "2026-12-24",
+ "run": "2026-12-25 17:18 UTC",
+ "etf_cutoff": "2026-12-25",
  "results": [
   {
    "kind": "etf",
@@ -930,7 +930,7 @@
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2018-09-25",
    "last_date": "2026-12-24",

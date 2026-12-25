@@ -1,6 +1,6 @@
-# Market Picture daily build - 2026-12-25 (2026-12-25 15:01 UTC)
+# Market Picture daily build - 2026-12-25 (2026-12-25 17:18 UTC)
 
-**45 ok, 6 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-24.
+**45 ok, 6 to check, 0 failed, of 51 series.** ETF prices up to 2026-12-25.
 
 | Layer | Series | Ticker/code | Status | Source | Last date | Last | Change | Added | Stored from | Notes |
 |---|---|---|---|---|---|---|---|---|---|---|
@@ -42,7 +42,7 @@
 | 6 Bonds | Global aggregate bonds (GBP hedged) | AGBP | ok | yfinance | 2026-12-24 | £4.5697 | +0.02% | 0 | 2017-11-21 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 6 Bonds | Short-dated US inflation-linked 0-5 years (GBP hedged) | TI5G | ok | yfinance | 2026-12-24 | £4.5477 | +0.10% | 0 | 2018-03-05 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 6 Bonds | Global inflation-linked government bonds (GBP hedged) | XGIG | ok | yfinance | 2026-12-24 | £24.9500 | +1.11% | 0 | 2011-11-25 | no price for weekday(s) 2026-12-18 |
-| 6 Bonds | Bank AT1 / CoCo bonds (GBP hedged) | AT1S | ok | yfinance | 2026-12-24 | £33.9044 | +0.18% | 1 | 2018-09-25 | no price for weekday(s) 2026-12-18 |
+| 6 Bonds | Bank AT1 / CoCo bonds (GBP hedged) | AT1S | ok | yfinance | 2026-12-24 | £33.9044 | +0.18% | 0 | 2018-09-25 | no price for weekday(s) 2026-12-18 |
 | 6 Bonds | Euro high yield, BB-rated (GBP hedged; history from Apr 2023) | EHYG | ok | yfinance | 2026-12-24 | £6.4640 | +0.20% | 0 | 2023-04-28 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 8 Real assets | Developed markets property | IWDP | ok | yfinance | 2026-12-24 | £19.5400 | +0.39% | 0 | 2009-01-02 | no price for weekday(s) 2026-12-18, 2026-12-21 |
 | 8 Real assets | Gold miners | GDGB | ok | yfinance | 2026-12-24 | £69.8600 | +2.27% | 0 | 2017-06-14 | no price for weekday(s) 2026-12-18, 2026-12-21 |
