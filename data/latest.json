@@ -1,7 +1,7 @@
 {
- "date": "2026-12-26",
- "run": "2026-12-26 16:33 UTC",
- "etf_cutoff": "2026-12-25",
+ "date": "2026-12-29",
+ "run": "2026-12-29 03:51 UTC",
+ "etf_cutoff": "2026-12-28",
  "results": [
   {
    "kind": "etf",
@@ -12,20 +12,20 @@
    "yahoo": "SWDA.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18, 2026-12-25"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 2,
    "revisions": [],
    "first": "2009-09-25",
-   "last_date": "2026-12-24",
-   "last_value": 110.48,
-   "n": 4356,
-   "age_days": 2,
-   "prev_date": "2026-12-23",
-   "change_pct": 0.528
+   "last_date": "2026-12-28",
+   "last_value": 110.6,
+   "n": 4358,
+   "age_days": 1,
+   "prev_date": "2026-12-24",
+   "change_pct": 0.109
   },
   {
    "kind": "etf",
@@ -36,18 +36,18 @@
    "yahoo": "SSAC.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2011-10-21",
    "last_date": "2026-12-24",
    "last_value": 91.92,
-   "n": 3831,
-   "age_days": 2,
+   "n": 3832,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.624
   },
@@ -60,18 +60,18 @@
    "yahoo": "EMIM.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2014-06-09",
    "last_date": "2026-12-24",
    "last_value": 37.24,
-   "n": 3170,
-   "age_days": 2,
+   "n": 3171,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.703
   },
@@ -84,20 +84,20 @@
    "yahoo": "ISF.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18, 2026-12-25"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 2,
    "revisions": [],
    "first": "2009-01-02",
-   "last_date": "2026-12-24",
-   "last_value": 10.63,
-   "n": 4541,
-   "age_days": 2,
-   "prev_date": "2026-12-23",
-   "change_pct": 0.264
+   "last_date": "2026-12-28",
+   "last_value": 10.7122,
+   "n": 4543,
+   "age_days": 1,
+   "prev_date": "2026-12-24",
+   "change_pct": 0.773
   },
   {
    "kind": "etf",
@@ -108,18 +108,18 @@
    "yahoo": "FTAL.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2012-02-28",
    "last_date": "2026-12-24",
    "last_value": 95.459999,
-   "n": 3743,
-   "age_days": 2,
+   "n": 3744,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.273
   },
@@ -132,18 +132,18 @@
    "yahoo": "CSP1.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2010-05-19",
    "last_date": "2026-12-24",
    "last_value": 625.86,
-   "n": 4192,
-   "age_days": 2,
+   "n": 4193,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.666
   },
@@ -156,18 +156,18 @@
    "yahoo": "VERX.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2014-09-30",
    "last_date": "2026-12-24",
    "last_value": 42.485001,
-   "n": 3090,
-   "age_days": 2,
+   "n": 3091,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.443
   },
@@ -180,18 +180,18 @@
    "yahoo": "SJPA.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2009-09-25",
    "last_date": "2026-12-24",
    "last_value": 60.8,
-   "n": 4356,
-   "age_days": 2,
+   "n": 4357,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.165
   },
@@ -204,18 +204,18 @@
    "yahoo": "CPJ1.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2010-01-12",
    "last_date": "2026-12-24",
    "last_value": 180.24,
-   "n": 4281,
-   "age_days": 2,
+   "n": 4282,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.547
   },
@@ -228,18 +228,18 @@
    "yahoo": "VAPX.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2013-05-21",
    "last_date": "2026-12-24",
    "last_value": 30.0075,
-   "n": 3435,
-   "age_days": 2,
+   "n": 3436,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.688
   },
@@ -252,18 +252,18 @@
    "yahoo": "IKOR.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2009-01-02",
    "last_date": "2026-12-24",
    "last_value": 80.595,
-   "n": 4536,
-   "age_days": 2,
+   "n": 4537,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.829
   },
@@ -276,18 +276,18 @@
    "yahoo": "ITWN.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2009-01-02",
    "last_date": "2026-12-24",
    "last_value": 121.09,
-   "n": 4540,
-   "age_days": 2,
+   "n": 4541,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 1.573
   },
@@ -300,18 +300,18 @@
    "yahoo": "MIDD.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2009-01-02",
    "last_date": "2026-12-24",
    "last_value": 22.7925,
-   "n": 4541,
-   "age_days": 2,
+   "n": 4542,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.385
   },
@@ -324,18 +324,18 @@
    "yahoo": "IWFV.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2014-10-06",
    "last_date": "2026-12-24",
    "last_value": 59.1,
-   "n": 3086,
-   "age_days": 2,
+   "n": 3087,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.203
   },
@@ -348,18 +348,18 @@
    "yahoo": "IWFQ.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2014-10-06",
    "last_date": "2026-12-24",
    "last_value": 68.13,
-   "n": 3086,
-   "age_days": 2,
+   "n": 3087,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.546
   },
@@ -372,18 +372,18 @@
    "yahoo": "IWFM.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2014-10-06",
    "last_date": "2026-12-24",
    "last_value": 79.245,
-   "n": 3086,
-   "age_days": 2,
+   "n": 3087,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.361
   },
@@ -396,18 +396,18 @@
    "yahoo": "WLDS.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2018-03-27",
    "last_date": "2026-12-24",
    "last_value": 7.811,
-   "n": 2208,
-   "age_days": 2,
+   "n": 2209,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.489
   },
@@ -420,18 +420,18 @@
    "yahoo": "CNX1.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2010-01-26",
    "last_date": "2026-12-24",
    "last_value": 1257.4,
-   "n": 4265,
-   "age_days": 2,
+   "n": 4266,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.753
   },
@@ -444,18 +444,21 @@
    "yahoo": "XXTW.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18"
+    "no price for weekday(s) 2026-12-18",
+    "1 stored price(s) differ from source now"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
    "added": 0,
-   "revisions": [],
+   "revisions": [
+    "2026-12-21: stored 130.439102, source now 101.559998"
+   ],
    "first": "2012-01-03",
    "last_date": "2026-12-24",
    "last_value": 101.559998,
    "n": 3755,
-   "age_days": 2,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 1.176
   },
@@ -468,18 +471,21 @@
    "yahoo": "XWHS.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18"
+    "no price for weekday(s) 2026-12-18",
+    "1 stored price(s) differ from source now"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
    "added": 0,
-   "revisions": [],
+   "revisions": [
+    "2026-12-21: stored 65.529602, source now 51.290001"
+   ],
    "first": "2012-01-03",
    "last_date": "2026-12-24",
    "last_value": 51.970001,
    "n": 3755,
-   "age_days": 2,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.173
   },
@@ -492,18 +498,18 @@
    "yahoo": "XWES.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2012-01-03",
    "last_date": "2026-12-24",
    "last_value": 58.5,
-   "n": 3754,
-   "age_days": 2,
+   "n": 3755,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": -0.332
   },
@@ -516,18 +522,21 @@
    "yahoo": "XWFS.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18"
+    "no price for weekday(s) 2026-12-18",
+    "1 stored price(s) differ from source now"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
    "added": 0,
-   "revisions": [],
+   "revisions": [
+    "2026-12-21: stored 44.918301, source now 35.154999"
+   ],
    "first": "2011-01-04",
    "last_date": "2026-12-24",
    "last_value": 35.732498,
    "n": 4002,
-   "age_days": 2,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.372
   },
@@ -540,18 +549,21 @@
    "yahoo": "XWIS.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18"
+    "no price for weekday(s) 2026-12-18",
+    "1 stored price(s) differ from source now"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
    "added": 0,
-   "revisions": [],
+   "revisions": [
+    "2026-12-21: stored 81.658203, source now 63.68"
+   ],
    "first": "2012-01-03",
    "last_date": "2026-12-24",
    "last_value": 64.735001,
    "n": 3755,
-   "age_days": 2,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.512
   },
@@ -564,18 +576,21 @@
    "yahoo": "XWCS.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18"
+    "no price for weekday(s) 2026-12-18",
+    "1 stored price(s) differ from source now"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
    "added": 0,
-   "revisions": [],
+   "revisions": [
+    "2026-12-21: stored 57.639198, source now 45.072498"
+   ],
    "first": "2012-01-03",
    "last_date": "2026-12-24",
    "last_value": 45.744999,
    "n": 3755,
-   "age_days": 2,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": -0.076
   },
@@ -588,18 +603,21 @@
    "yahoo": "XWDS.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18"
+    "no price for weekday(s) 2026-12-18",
+    "1 stored price(s) differ from source now"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
    "added": 0,
-   "revisions": [],
+   "revisions": [
+    "2026-12-21: stored 68.453003, source now 53.525002"
+   ],
    "first": "2012-01-03",
    "last_date": "2026-12-24",
    "last_value": 54.310001,
    "n": 3756,
-   "age_days": 2,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.574
   },
@@ -613,18 +631,21 @@
    "dist": false,
    "flags": [
     "history before 2023-08-31 from XDWU.L at GBPUSD=X (3192 days, overlap gap 0.25%)",
-    "no price for weekday(s) 2026-12-18"
+    "no price for weekday(s) 2026-12-18",
+    "1 stored price(s) differ from source now"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
    "added": 0,
-   "revisions": [],
+   "revisions": [
+    "2026-12-21: stored 47.437199, source now 37.099998"
+   ],
    "first": "2010-11-22",
    "last_date": "2026-12-24",
    "last_value": 37.700001,
    "n": 4031,
-   "age_days": 2,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.133
   },
@@ -637,18 +658,21 @@
    "yahoo": "XSMW.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18"
+    "no price for weekday(s) 2026-12-18",
+    "1 stored price(s) differ from source now"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
    "added": 0,
-   "revisions": [],
+   "revisions": [
+    "2026-12-21: stored 72.579201, source now 56.610001"
+   ],
    "first": "2012-01-03",
    "last_date": "2026-12-24",
    "last_value": 57.52,
    "n": 3755,
-   "age_days": 2,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.647
   },
@@ -661,18 +685,21 @@
    "yahoo": "XSSW.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18"
+    "no price for weekday(s) 2026-12-18",
+    "1 stored price(s) differ from source now"
    ],
-   "status": "ok",
+   "status": "check",
    "source": "yfinance",
    "currency": "GBP",
    "added": 0,
-   "revisions": [],
+   "revisions": [
+    "2026-12-21: stored 32.789501, source now 25.775"
+   ],
    "first": "2012-01-03",
    "last_date": "2026-12-24",
    "last_value": 25.987499,
    "n": 3755,
-   "age_days": 2,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.318
   },
@@ -685,18 +712,18 @@
    "yahoo": "IGLS.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2009-04-17",
    "last_date": "2026-12-24",
    "last_value": 127.040001,
-   "n": 4469,
-   "age_days": 2,
+   "n": 4470,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": -0.024
   },
@@ -709,18 +736,18 @@
    "yahoo": "IGLT.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2008-01-02",
    "last_date": "2026-12-24",
    "last_value": 9.635,
-   "n": 4795,
-   "age_days": 2,
+   "n": 4796,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.286
   },
@@ -733,18 +760,18 @@
    "yahoo": "GLTL.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2012-05-17",
    "last_date": "2026-12-24",
    "last_value": 34.110001,
-   "n": 3689,
-   "age_days": 2,
+   "n": 3690,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.412
   },
@@ -757,18 +784,18 @@
    "yahoo": "INXG.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2008-01-02",
    "last_date": "2026-12-24",
    "last_value": 10.792,
-   "n": 4795,
-   "age_days": 2,
+   "n": 4796,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.335
   },
@@ -781,18 +808,18 @@
    "yahoo": "SLXX.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2008-01-02",
    "last_date": "2026-12-24",
    "last_value": 118.589996,
-   "n": 4795,
-   "age_days": 2,
+   "n": 4796,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.224
   },
@@ -805,18 +832,18 @@
    "yahoo": "GHYS.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2013-06-25",
    "last_date": "2026-12-24",
    "last_value": 85.925003,
-   "n": 3393,
-   "age_days": 2,
+   "n": 3394,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.105
   },
@@ -829,18 +856,18 @@
    "yahoo": "EMHG.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2018-03-21",
    "last_date": "2026-12-24",
    "last_value": 3.5915,
-   "n": 2213,
-   "age_days": 2,
+   "n": 2214,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": -0.437
   },
@@ -853,18 +880,18 @@
    "yahoo": "AGBP.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2017-11-21",
    "last_date": "2026-12-24",
    "last_value": 4.56975,
-   "n": 2296,
-   "age_days": 2,
+   "n": 2297,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.022
   },
@@ -877,18 +904,18 @@
    "yahoo": "TI5G.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2018-03-05",
    "last_date": "2026-12-24",
    "last_value": 4.54775,
-   "n": 2225,
-   "age_days": 2,
+   "n": 2226,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.105
   },
@@ -912,7 +939,7 @@
    "last_date": "2026-12-24",
    "last_value": 24.95,
    "n": 3809,
-   "age_days": 2,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 1.114
   },
@@ -936,7 +963,7 @@
    "last_date": "2026-12-24",
    "last_value": 33.90439,
    "n": 2084,
-   "age_days": 2,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.176
   },
@@ -949,18 +976,18 @@
    "yahoo": "EHYG.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2023-04-28",
    "last_date": "2026-12-24",
    "last_value": 6.464,
-   "n": 925,
-   "age_days": 2,
+   "n": 926,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.202
   },
@@ -973,18 +1000,18 @@
    "yahoo": "IWDP.L",
    "dist": true,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2009-01-02",
    "last_date": "2026-12-24",
    "last_value": 19.54,
-   "n": 4540,
-   "age_days": 2,
+   "n": 4541,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 0.385
   },
@@ -997,18 +1024,18 @@
    "yahoo": "GDGB.L",
    "dist": false,
    "flags": [
-    "no price for weekday(s) 2026-12-18, 2026-12-21"
+    "no price for weekday(s) 2026-12-18"
    ],
    "status": "ok",
    "source": "yfinance",
    "currency": "GBP",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2017-06-14",
    "last_date": "2026-12-24",
    "last_value": 69.860001,
-   "n": 2407,
-   "age_days": 2,
+   "n": 2408,
+   "age_days": 5,
    "prev_date": "2026-12-23",
    "change_pct": 2.269
   },
@@ -1027,7 +1054,7 @@
    "last_date": "2026-12-23",
    "last_value": 4.0,
    "n": 6818,
-   "age_days": 3,
+   "age_days": 6,
    "prev_date": "2026-12-22",
    "change_bp": 0.0
   },
@@ -1039,7 +1066,7 @@
    "source": "boe-iadb",
    "code": "IUDMNPY",
    "flags": [
-    "latest 9 days old"
+    "latest 12 days old"
    ],
    "status": "check",
    "added": 0,
@@ -1048,7 +1075,7 @@
    "last_date": "2026-12-17",
    "last_value": 5.0,
    "n": 6814,
-   "age_days": 9,
+   "age_days": 12,
    "prev_date": "2026-12-16",
    "change_bp": 7.1
   },
@@ -1060,7 +1087,7 @@
    "source": "boe-iadb",
    "code": "IUDSNPY",
    "flags": [
-    "latest 9 days old"
+    "latest 12 days old"
    ],
    "status": "check",
    "added": 0,
@@ -1069,7 +1096,7 @@
    "last_date": "2026-12-17",
    "last_value": 4.6351,
    "n": 6814,
-   "age_days": 9,
+   "age_days": 12,
    "prev_date": "2026-12-16",
    "change_bp": 6.1
   },
@@ -1081,7 +1108,7 @@
    "source": "boe-iadb",
    "code": "IUDLNPY",
    "flags": [
-    "latest 9 days old"
+    "latest 12 days old"
    ],
    "status": "check",
    "added": 0,
@@ -1090,7 +1117,7 @@
    "last_date": "2026-12-17",
    "last_value": 5.3978,
    "n": 6814,
-   "age_days": 9,
+   "age_days": 12,
    "prev_date": "2026-12-16",
    "change_bp": 6.0
   },
@@ -1102,7 +1129,7 @@
    "source": "boe-iadb",
    "code": "IUDSRZC",
    "flags": [
-    "latest 9 days old"
+    "latest 12 days old"
    ],
    "status": "check",
    "added": 0,
@@ -1111,7 +1138,7 @@
    "last_date": "2026-12-17",
    "last_value": 1.3808,
    "n": 6814,
-   "age_days": 9,
+   "age_days": 12,
    "prev_date": "2026-12-16",
    "change_bp": 1.2
   },
@@ -1123,7 +1150,7 @@
    "source": "boe-iadb",
    "code": "IUDMRZC",
    "flags": [
-    "latest 9 days old"
+    "latest 12 days old"
    ],
    "status": "check",
    "added": 0,
@@ -1132,7 +1159,7 @@
    "last_date": "2026-12-17",
    "last_value": 1.928,
    "n": 6814,
-   "age_days": 9,
+   "age_days": 12,
    "prev_date": "2026-12-16",
    "change_bp": 3.6
   },
@@ -1144,7 +1171,7 @@
    "source": "boe-iadb",
    "code": "IUDLRZC",
    "flags": [
-    "latest 9 days old"
+    "latest 12 days old"
    ],
    "status": "check",
    "added": 0,
@@ -1153,7 +1180,7 @@
    "last_date": "2026-12-17",
    "last_value": 2.4164,
    "n": 6814,
-   "age_days": 9,
+   "age_days": 12,
    "prev_date": "2026-12-16",
    "change_bp": 3.4
   },
@@ -1166,15 +1193,15 @@
    "code": "DGS10",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2000-01-03",
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-28",
    "last_value": 5.04,
-   "n": 6748,
-   "age_days": 2,
-   "prev_date": "2026-12-23",
-   "change_bp": 1.0
+   "n": 6749,
+   "age_days": 1,
+   "prev_date": "2026-12-24",
+   "change_bp": 0.0
   },
   {
    "kind": "rate",
@@ -1185,15 +1212,15 @@
    "code": "DGS2",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2000-01-03",
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-28",
    "last_value": 4.85,
-   "n": 6748,
-   "age_days": 2,
-   "prev_date": "2026-12-23",
-   "change_bp": -1.0
+   "n": 6749,
+   "age_days": 1,
+   "prev_date": "2026-12-24",
+   "change_bp": 0.0
   }
  ]
 }
