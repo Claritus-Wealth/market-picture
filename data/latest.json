@@ -1,6 +1,6 @@
 {
  "date": "2026-12-30",
- "run": "2026-12-30 02:02 UTC",
+ "run": "2026-12-30 15:26 UTC",
  "etf_cutoff": "2026-12-29",
  "results": [
   {
@@ -952,21 +952,20 @@
    "yahoo": "AT1S.L",
    "dist": true,
    "flags": [
-    "latest price 6 days old",
-    "no price for weekday(s) 2026-12-18"
+    "no price for weekday(s) 2026-12-18, 2026-12-25, 2026-12-28"
    ],
-   "status": "check",
+   "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2018-09-25",
-   "last_date": "2026-12-24",
-   "last_value": 33.90439,
-   "n": 2084,
-   "age_days": 6,
-   "prev_date": "2026-12-23",
-   "change_pct": 0.176
+   "last_date": "2026-12-29",
+   "last_value": 33.86332,
+   "n": 2085,
+   "age_days": 1,
+   "prev_date": "2026-12-24",
+   "change_pct": -0.121
   },
   {
    "kind": "etf",
@@ -1049,14 +1048,14 @@
    "code": "IUDBEDR",
    "flags": [],
    "status": "ok",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2000-01-04",
-   "last_date": "2026-12-24",
+   "last_date": "2026-12-29",
    "last_value": 4.0,
-   "n": 6819,
-   "age_days": 6,
-   "prev_date": "2026-12-23",
+   "n": 6820,
+   "age_days": 1,
+   "prev_date": "2026-12-24",
    "change_bp": 0.0
   },
   {
@@ -1194,7 +1193,7 @@
    "code": "DGS10",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-29",
@@ -1213,7 +1212,7 @@
    "code": "DGS2",
    "flags": [],
    "status": "ok",
-   "added": 1,
+   "added": 0,
    "revisions": [],
    "first": "2000-01-03",
    "last_date": "2026-12-29",
