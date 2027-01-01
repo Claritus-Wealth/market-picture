@@ -1,6 +1,6 @@
 {
  "date": "2027-01-01",
- "run": "2027-01-01 02:09 UTC",
+ "run": "2027-01-01 16:08 UTC",
  "etf_cutoff": "2026-12-31",
  "results": [
   {
@@ -957,15 +957,15 @@
    "status": "ok",
    "source": "yfinance",
    "currency": "GBp",
-   "added": 0,
+   "added": 1,
    "revisions": [],
    "first": "2018-09-25",
-   "last_date": "2026-12-30",
-   "last_value": 33.85658,
-   "n": 2086,
-   "age_days": 2,
-   "prev_date": "2026-12-29",
-   "change_pct": -0.02
+   "last_date": "2026-12-31",
+   "last_value": 33.85644,
+   "n": 2087,
+   "age_days": 1,
+   "prev_date": "2026-12-30",
+   "change_pct": -0.0
   },
   {
    "kind": "etf",
