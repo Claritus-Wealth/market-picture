@@ -1,4 +1,4 @@
-# Market Picture daily build - 2027-01-01 (2027-01-01 18:33 UTC)
+# Market Picture daily build - 2027-01-02 (2027-01-02 02:17 UTC)
 
 **34 ok, 15 to check, 2 failed, of 51 series.** ETF prices up to 2027-01-01.
 
@@ -47,11 +47,11 @@
 | 8 Real assets | Developed markets property | IWDP | ok | yfinance | 2026-12-31 | £19.4050 | -0.77% | 0 | 2009-01-02 | no price for weekday(s) 2026-12-18, 2026-12-25, 2026-12-28 |
 | 8 Real assets | Gold miners | GDGB | ok | yfinance | 2026-12-31 | £67.6300 | +0.83% | 0 | 2017-06-14 | no price for weekday(s) 2026-12-18, 2026-12-25, 2026-12-28 |
 | 7 Rates | Bank Rate | IUDBEDR | ok | boe-iadb | 2026-12-30 | 4.00% | +0.0bp | 0 | 2000-01-04 |  |
-| 7 Rates | 10-year gilt nominal par yield | IUDMNPY | check | boe-iadb | 2026-12-17 | 5.00% | +7.1bp | 0 | 2000-01-04 | latest 15 days old |
-| 7 Rates | 5-year gilt nominal par yield | IUDSNPY | check | boe-iadb | 2026-12-17 | 4.64% | +6.1bp | 0 | 2000-01-04 | latest 15 days old |
-| 7 Rates | 20-year gilt nominal par yield | IUDLNPY | check | boe-iadb | 2026-12-17 | 5.40% | +6.0bp | 0 | 2000-01-04 | latest 15 days old |
-| 7 Rates | 5-year real gilt yield (zero coupon) | IUDSRZC | check | boe-iadb | 2026-12-17 | 1.38% | +1.2bp | 0 | 2000-01-04 | latest 15 days old |
-| 7 Rates | 10-year real gilt yield (zero coupon) | IUDMRZC | check | boe-iadb | 2026-12-17 | 1.93% | +3.6bp | 0 | 2000-01-04 | latest 15 days old |
-| 7 Rates | 20-year real gilt yield (zero coupon) | IUDLRZC | check | boe-iadb | 2026-12-17 | 2.42% | +3.4bp | 0 | 2000-01-04 | latest 15 days old |
+| 7 Rates | 10-year gilt nominal par yield | IUDMNPY | check | boe-iadb | 2026-12-17 | 5.00% | +7.1bp | 0 | 2000-01-04 | latest 16 days old |
+| 7 Rates | 5-year gilt nominal par yield | IUDSNPY | check | boe-iadb | 2026-12-17 | 4.64% | +6.1bp | 0 | 2000-01-04 | latest 16 days old |
+| 7 Rates | 20-year gilt nominal par yield | IUDLNPY | check | boe-iadb | 2026-12-17 | 5.40% | +6.0bp | 0 | 2000-01-04 | latest 16 days old |
+| 7 Rates | 5-year real gilt yield (zero coupon) | IUDSRZC | check | boe-iadb | 2026-12-17 | 1.38% | +1.2bp | 0 | 2000-01-04 | latest 16 days old |
+| 7 Rates | 10-year real gilt yield (zero coupon) | IUDMRZC | check | boe-iadb | 2026-12-17 | 1.93% | +3.6bp | 0 | 2000-01-04 | latest 16 days old |
+| 7 Rates | 20-year real gilt yield (zero coupon) | IUDLRZC | check | boe-iadb | 2026-12-17 | 2.42% | +3.4bp | 0 | 2000-01-04 | latest 16 days old |
 | 7 Rates | US 10-year Treasury yield | DGS10 | failed | treasury |  |  |  |  |  | us-treasury: HTTPError: HTTP Error 404: Not Found; fred: RuntimeError: TimeoutError: The read operation timed out |
 | 7 Rates | US 2-year Treasury yield | DGS2 | failed | treasury |  |  |  |  |  | us-treasury: HTTPError: HTTP Error 404: Not Found; fred: RuntimeError: TimeoutError: The read operation timed out |
